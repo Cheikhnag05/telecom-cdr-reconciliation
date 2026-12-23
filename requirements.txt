@@ -1,0 +1,6 @@
+numpy>=2.0
+pandas>=2.2
+duckdb>=1.1
+matplotlib>=3.9
+sqlglot>=25
+pytest>=8

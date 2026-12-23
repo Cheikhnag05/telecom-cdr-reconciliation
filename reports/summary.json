@@ -1,0 +1,47 @@
+{
+  "raw_cdr_rows": 297308,
+  "accepted": 294425,
+  "rejects": {
+    "dup_cdr": 2000,
+    "unknown_subscriber": 333,
+    "bad_timestamp": 300,
+    "negative_duration": 250
+  },
+  "reconciliation": {
+    "matched": {
+      "records": 290925,
+      "pct": 96.975,
+      "billed_minus_expected": 0.0
+    },
+    "billed_without_cdr": {
+      "records": 4692,
+      "pct": 1.564,
+      "billed_minus_expected": 349.34
+    },
+    "unbilled": {
+      "records": 2500,
+      "pct": 0.833,
+      "billed_minus_expected": -184.64
+    },
+    "charge_mismatch": {
+      "records": 1000,
+      "pct": 0.333,
+      "billed_minus_expected": 46.97
+    },
+    "cdr_rejected": {
+      "records": 883,
+      "pct": 0.294,
+      "billed_minus_expected": 68.52
+    }
+  },
+  "volume_gaps": [
+    {
+      "date": "2026-03-18",
+      "pct_vs_neighbours": -49.6
+    }
+  ],
+  "subscribers": {
+    "active": 6592,
+    "inactive_14d": 908
+  }
+}
